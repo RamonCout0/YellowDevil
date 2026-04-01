@@ -1,5 +1,5 @@
 """
-utils/embeds.py  ·  Biblioteca visual da Hanako
+utils/embeds.py  ·  Biblioteca visual do Yellow Devil
 Toda formatação, cores e blocos ANSI passam por aqui.
 """
 from __future__ import annotations
@@ -59,11 +59,11 @@ OPTION_LETTERS = ["A","B","C","D","E","F","G","H","I","J"]
 YESNO_EMOJIS = {"sim": "👍", "nao": "👎"}
 
 # ════════════════════════════  HELPERS  ══════════════════════════════
-FOOTER_TEXTO = "Hanako  ·  Votações da Comunidade Indie BR"
+FOOTER_TEXTO = "Yellow Devil  ·  Votações da Comunidade Indie BR"
 
 
 def _footer(bot_user=None) -> dict:
-    icon = bot_user.display_avatar.url if bot_user else discord.Embed.Empty
+    icon = bot_user.display_avatar.url if bot_user else None
     return {"text": FOOTER_TEXTO, "icon_url": icon}
 
 
@@ -193,7 +193,7 @@ def poll_embed(
         inline=True,
     )
 
-    em.set_author(name=f"Criado por {criador}", icon_url=discord.Embed.Empty)
+    em.set_author(name=f"Criado por {criador}", icon_url=None)
     em.set_footer(**_footer(bot_user))
     return em
 

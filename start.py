@@ -22,5 +22,5 @@ logging.basicConfig(
 
 sys.path.insert(0, os.path.dirname(__file__))
 
-from YellowDevil import main
+from yellow_devil import main
 asyncio.run(main())

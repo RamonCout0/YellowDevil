@@ -1,5 +1,5 @@
 """
-cogs/config.py  ·  Configuração da Yellow Devil por servidor
+cogs/config.py  ·  Configuração do Yellow Devil por servidor
 
 Chaves disponíveis:
   canal_polls       — canal padrão para enquetes

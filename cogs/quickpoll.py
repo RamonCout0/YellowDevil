@@ -2,8 +2,9 @@
 cogs/quickpoll.py  ·  Votações rápidas sim/não
 
 Comandos:
-  h!voto <pergunta> [duração]  — cria votação rápida sim/não
-  h!votação <pergunta> [dur]   — alias
+  h!voto <pergunta> [duração]     — cria votação rápida sim/não
+  h!votarapido <pergunta> [dur]   — alias
+  h!vr <pergunta> [dur]           — alias curto
 
 Exemplos:
   h!voto "Fazer live essa semana?" 1h
@@ -63,7 +64,7 @@ class QuickPoll(commands.Cog, name="Votação Rápida"):
         gdata[qid] = data
         self._store.set(str(guild_id), gdata)
 
-    @commands.command(name="voto", aliases=["votacao", "votação", "qpoll"])
+    @commands.command(name="voto", aliases=["qpoll", "votarapido", "vr"])
     @commands.guild_only()
     async def voto(self, ctx: commands.Context, pergunta: str, duracao: str = "10m"):
         """

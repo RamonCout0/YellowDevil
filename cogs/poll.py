@@ -1,5 +1,5 @@
 """
-cogs/poll.py  ·  Votações completas da Yellow Devil
+cogs/poll.py  ·  Votações completas do Yellow Devil
 
 Comandos:
   h!poll criar            — wizard interativo completo
@@ -167,7 +167,7 @@ class Poll(commands.Cog, name="Votações"):
             description=(
                 "```ansi\n"
                 "\u001b[1;34m╔══════════════════════════════════════╗\u001b[0m\n"
-                "\u001b[1;34m║      NOVA ENQUETE  ·  YELLOW DEVIL   ║\u001b[0m\n"
+                "\u001b[1;34m║      NOVA ENQUETE  ·  YELLOW DEVIL         ║\u001b[0m\n"
                 "\u001b[1;34m╚══════════════════════════════════════╝\u001b[0m\n"
                 "\u001b[0;37mResponda cada pergunta no chat.\u001b[0m\n"
                 "\u001b[0;31mEnvie  cancelar  a qualquer momento.\u001b[0m\n"

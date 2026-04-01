@@ -1,6 +1,6 @@
 """
 ╔══════════════════════════════════════════════════════════════════╗
-║   YELLOW DEVIL  ·  Bot de Votação                                      ║
+║   YELLOW DEVIL  ·  Bot de Votação                                ║
 ║   Comunidade Brasileira de Gamedevs Indie                        ║
 ║   Compatível com ShardCloud  ·  discord.py 2.4+                  ║
 ╚══════════════════════════════════════════════════════════════════╝

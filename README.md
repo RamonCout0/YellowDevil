@@ -1,4 +1,4 @@
-# 🗳️ Yellow Devil — Bot de Votações Indie
+# 🗳️ Hanako — Bot de Votações Indie
 
 > Bot de Discord para votações, enquetes e decisões da comunidade  
 > Feito para gamedevs indie brasileiros
@@ -18,7 +18,7 @@
 
 ## 🚀 Deploy no ShardCloud
 
-1. Upload da pasta `YellowDevil/`
+1. Upload da pasta `hanako/`
 2. Definir variável de ambiente `DISCORD_TOKEN`
 3. Arquivo de entrada: `start.py`
 4. Python: **3.11+**
@@ -82,8 +82,8 @@ Reaja com 👍 sim / 👎 não. Resultado automático ao encerrar.
 ## 📁 Estrutura
 
 ```
-YellowDevil/
-├── YellowDevil.py          # Entry point + bot
+hanako/
+├── hanako.py          # Entry point + bot
 ├── start.py           # Compatível ShardCloud
 ├── requirements.txt
 ├── .env.example
@@ -109,4 +109,4 @@ YellowDevil/
 
 ---
 
-*YellowDevil  ·  Votações da Comunidade Indie BR*
+*Hanako  ·  Votações da Comunidade Indie BR*

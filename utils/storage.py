@@ -10,7 +10,7 @@ import logging
 import os
 from typing import Any
 
-log = logging.getLogger("hanako.storage")
+log = logging.getLogger("yellow_devil.storage")
 DATA_DIR = os.environ.get("DATA_DIR", "data")
 
 

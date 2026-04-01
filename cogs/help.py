@@ -1,5 +1,5 @@
 """
-cogs/help.py  ·  Help visual da Yellow Devil
+cogs/help.py  ·  Help visual do Yellow Devil
 """
 from __future__ import annotations
 import discord
@@ -24,9 +24,9 @@ class Help(commands.Cog, name="Help"):
             title=f"{Icon.SPARKLE}  Yellow Devil  ·  Central de Ajuda",
             description=(
                 "```ansi\n"
-                "\u001b[1;35m╔════════════════════════════════════════════╗\u001b[0m\n"
-                "\u001b[1;35m║   Yellow Devil  ·  Bot de Votações Indie   ║\u001b[0m\n"
-                "\u001b[1;35m╚════════════════════════════════════════════╝\u001b[0m\n"
+                "\u001b[1;35m╔══════════════════════════════════════╗\u001b[0m\n"
+                "\u001b[1;35m║   YELLOW DEVIL  ·  Bot de Votações Indie   ║\u001b[0m\n"
+                "\u001b[1;35m╚══════════════════════════════════════╝\u001b[0m\n"
                 "\u001b[0;37mPrefixo: \u001b[1;37mh!\u001b[0m\n"
                 "```"
             ),
