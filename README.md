@@ -1,4 +1,4 @@
-# 🗳️ Hanako — Bot de Votações Indie
+# 🗳️ Yellow Devil — Bot de Votações Indie
 
 > Bot de Discord para votações, enquetes e decisões da comunidade  
 > Feito para gamedevs indie brasileiros
