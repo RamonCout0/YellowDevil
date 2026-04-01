@@ -18,7 +18,7 @@
 
 ## 🚀 Deploy no ShardCloud
 
-1. Upload da pasta `hanako/`
+1. Upload da pasta `YellowDevil/`
 2. Definir variável de ambiente `DISCORD_TOKEN`
 3. Arquivo de entrada: `start.py`
 4. Python: **3.11+**
@@ -82,8 +82,8 @@ Reaja com 👍 sim / 👎 não. Resultado automático ao encerrar.
 ## 📁 Estrutura
 
 ```
-hanako/
-├── hanako.py          # Entry point + bot
+YellowDevil/
+├── YellowDevil.py          # Entry point + bot
 ├── start.py           # Compatível ShardCloud
 ├── requirements.txt
 ├── .env.example
@@ -109,4 +109,4 @@ hanako/
 
 ---
 
-*Hanako  ·  Votações da Comunidade Indie BR*
+*YellowDevil  ·  Votações da Comunidade Indie BR*
